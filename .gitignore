@@ -1,0 +1,11 @@
+.venv/
+.git_placeholder_backup/
+__pycache__/
+*.py[cod]
+
+agrofloresta_virtual/dist/
+agrofloresta_virtual/__pycache__/
+agrofloresta_virtual/src/__pycache__/
+
+.DS_Store
+Thumbs.db

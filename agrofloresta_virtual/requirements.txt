@@ -1,0 +1,5 @@
+# Use pygame-ce para Python 3.12+  (mesma API, import pygame)
+pygame-ce>=2.1.0
+
+# Alternativa para Python <= 3.11:
+# pygame>=2.1.0
